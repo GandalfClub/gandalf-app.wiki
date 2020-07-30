@@ -7,7 +7,7 @@
 
 ## Sign In / Up
 Possible personal info fields:
-* phone
-* messengers
-* full name
-* avatar
+* phone (required)
+* messengers (optional)
+* full name (required)
+* avatar (optional)
