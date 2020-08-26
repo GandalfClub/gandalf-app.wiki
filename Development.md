@@ -14,3 +14,8 @@ For example each page of application in also `lib`, but also it can be a `common
 > ./store/feature/feature.reducer.ts <br>
 > ./store/feature/feature.selectors.ts <br>
 > ./store/feature/feature.actions.ts <br>
+## Events
+Event class name must represent action.
+* For `load data` cases common approach is using `LoadEvents => LoadEventsSuccess => LoadEventsFail`.
+* For storing any downloadable entity please use `EntityWrapper<T>` interface.
+
