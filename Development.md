@@ -18,4 +18,10 @@ For example each page of application in also `lib`, but also it can be a `common
 Event class name must represent action.
 * For `load data` cases common approach is using `LoadEvents => LoadEventsSuccess => LoadEventsFail`.
 * For storing any downloadable entity please use `EntityWrapper<T>` interface.
+# Proxy configuration.
+
+Gandalf uses two ways of proxying to a backend server: “proxy.conf.json” and “http-proxy-middleware’.
+
+* proxy.conf.json - used only for ‘ng serve’ option. This proxy configuration ignored when you run ‘node server.js’ or deploy on Heroku. 
+* http-proxy-middleware - used by express server. You should register your proxying scheme in server.js before deploying.
 
