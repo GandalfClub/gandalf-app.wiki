@@ -18,6 +18,8 @@ For example each page of application in also `lib`, but also it can be a `common
 Event class name must represent action.
 * For `load data` cases common approach is using `LoadEvents => LoadEventsSuccess => LoadEventsFail`.
 * For storing any downloadable entity please use `EntityWrapper<T>` interface.
+## Feature Key variable naming
+* Feature Key variable for feature store must represent lib name ex `./libs/event-description/` => `eventDescriptionFeatureKey`
 # Proxy configuration.
 
 Gandalf uses two ways of proxying to a backend server: “proxy.conf.json” and “http-proxy-middleware’.
