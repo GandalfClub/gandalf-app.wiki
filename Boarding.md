@@ -9,6 +9,12 @@
 8. After implementation is done create PR for your branch and ask team in skype to review it (test can be implemented after first review, to stabilize codebase).
 9. After PR reviewed and merged go to `Board` and move your task to `Closed`.
 
+# How to start application locally
+* Clone [https://github.com/GandalfClub/gandalf-app](https://github.com/GandalfClub/gandalf-app)
+* Go to `frontend` folder.
+* Run `npm ci`.
+* Run `npm run start`.
+
 # Tech details
 * If you create or update /libs/common-components consider update demo page also [https://gandalf-frontend.herokuapp.com/demo](https://gandalf-frontend.herokuapp.com/demo)
 * Reuse typographics and basic sizes (units) from variables.scss.
